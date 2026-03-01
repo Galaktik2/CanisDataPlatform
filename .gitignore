@@ -1,0 +1,24 @@
+# PostgresSQL dumps (fichiers lourds, pas à push sur GitHub)
+*.sql
+*.dump
+*.backup
+
+# pgAdmin
+*.pgpass
+
+# Variables d'environnement (sécurité !)
+.env
+*.env
+
+# Docker
+docker-compose.override.yml
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+
+# Fichiers générés
+*_fixed.sql
