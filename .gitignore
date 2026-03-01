@@ -1,5 +1,5 @@
 # PostgresSQL dumps (fichiers lourds, pas à push sur GitHub)
-*.sql
+db/dumps/*.sql
 *.dump
 *.backup
 
